@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NYC DSSG — Data Science for Social Good</title>
+  <meta name="description" content="NYC grassroot organizers uniting data scientists, AI engineers, and IT professionals to drive social impact through pro bono nonprofit work." />
+  <meta name="keywords" content="data science, social good, nonprofit, pro bono, NYC, AI, machine learning, volunteers, hackathon" />
+  <meta property="og:title" content="NYC DSSG — Data Science for Social Good" />
+  <meta property="og:description" content="We unite data scientists, AI engineers, and IT professionals to drive social impact through pro bono nonprofit work in New York City." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.nyc-dssg.org/" />
+  <link rel="canonical" href="https://www.nyc-dssg.org/" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a href="/" class="nav-logo" aria-label="NYC DSSG Home">
+        <span class="logo-mark">NYC</span>
+        <span class="logo-sep">×</span>
+        <span class="logo-text">DSSG</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#volunteer" class="nav-cta">Volunteer</a></li>
+        <li><a href="#meeting" class="nav-cta-primary">Book a Meeting</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+      </div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        New York City · Grassroots · Pro Bono
+      </div>
+      <h1 class="hero-headline">
+        Data Science<br />
+        <em>for Social Good</em>
+      </h1>
+      <p class="hero-mission">
+        We're NYC grassroot organizers uniting data scientists, AI engineers, and IT professionals to drive social impact through pro bono nonprofit work.
+      </p>
+      <div class="hero-actions">
+        <a href="#services" class="btn btn-primary">See Our Services</a>
+        <a href="#volunteer" class="btn btn-outline">Join as Volunteer</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number">50+</span>
+          <span class="stat-label">Volunteers</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">12+</span>
+          <span class="stat-label">Nonprofits Served</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">4</span>
+          <span class="stat-label">Focus Areas</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">Pro Bono</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll to explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- FOCUS AREAS -->
+  <section class="focus-areas">
+    <div class="container">
+      <p class="section-eyebrow">Where we focus</p>
+      <div class="focus-grid">
+        <div class="focus-card">
+          <div class="focus-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3.75 21h16.5M4.5 3h15M5.25 3v18m13.5-18v18M9 6.75h1.5m-1.5 3h1.5m-1.5 3h1.5m3-6H15m-1.5 3H15m-1.5 3H15M9 21v-3.375c0-.621.504-1.125 1.125-1.125h3.75c.621 0 1.125.504 1.125 1.125V21"/></svg>
+          </div>
+          <h3>Immigration</h3>
+          <p>Data tools empowering immigrant communities with access to resources, legal aid tracking, and policy impact analysis.</p>
+        </div>
+        <div class="focus-card">
+          <div class="focus-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.25 18 9 11.25l4.306 4.306a11.95 11.95 0 0 1 5.814-5.518l2.74-1.22m0 0-5.94-2.281m5.94 2.28-2.28 5.941"/></svg>
+          </div>
+          <h3>Democracy</h3>
+          <p>Strengthening civic engagement through voter data analysis, election transparency tools, and community participation platforms.</p>
+        </div>
+        <div class="focus-card">
+          <div class="focus-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15.59 14.37a6 6 0 0 1-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 0 0 6.16-12.12A14.98 14.98 0 0 0 9.631 8.41m5.96 5.96a14.926 14.926 0 0 1-5.841 2.58m-.119-8.54a6 6 0 0 0-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 0 0-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 0 1-2.448-2.448 14.9 14.9 0 0 1 .06-.312m-2.24 2.39a4.493 4.493 0 0 0-1.757 4.306 4.493 4.493 0 0 0 4.306-1.758M16.5 9a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0Z"/></svg>
+          </div>
+          <h3>Food Sustainability</h3>
+          <p>Mapping food insecurity, identifying food deserts, and connecting underserved communities to nutritional resources across NYC.</p>
+        </div>
+        <div class="focus-card">
+          <div class="focus-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m.94 3.198.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0 1 12 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 0 1 6 18.719m12 0a5.971 5.971 0 0 0-.941-3.197m0 0A5.995 5.995 0 0 0 12 12.75a5.995 5.995 0 0 0-5.058 2.772m0 0a3 3 0 0 0-4.681 2.72 8.986 8.986 0 0 0 3.74.477m.94-3.197a5.971 5.971 0 0 0-.94 3.197M15 6.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm6 3a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Zm-13.5 0a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Z"/></svg>
+          </div>
+          <h3>Social Equity</h3>
+          <p>Building tools that illuminate systemic inequities in housing, criminal justice, healthcare access, and economic opportunity.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">What we offer</p>
+        <h2 class="section-title">Pro Bono Services<br />for Nonprofits</h2>
+        <p class="section-subtitle">We partner with small and mid-size nonprofits to deliver real technical capacity, at no cost. Every engagement is mission-driven and community-first.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card service-card--featured">
+          <div class="service-number">01</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3.75 3v11.25A2.25 2.25 0 0 0 6 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0 1 18 16.5h-2.25m-7.5 0h7.5m-7.5 0-1 3m8.5-3 1 3m0 0 .5 1.5m-.5-1.5h-9.5m0 0-.5 1.5m.75-9 3-3 2.148 2.148A12.061 12.061 0 0 1 16.5 7.605"/></svg>
+          </div>
+          <h3>Data Analysis & Visualization</h3>
+          <p>Transform raw organizational data into compelling dashboards, reports, and interactive visualizations that tell your story and drive decision-making.</p>
+          <ul class="service-list">
+            <li>Custom dashboards and KPI tracking</li>
+            <li>Program impact reporting</li>
+            <li>Grant-ready data narratives</li>
+            <li>Geospatial mapping and analysis</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-number">02</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09ZM18.259 8.715 18 9.75l-.259-1.035a3.375 3.375 0 0 0-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 0 0 2.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 0 0 2.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 0 0-2.456 2.456ZM16.894 20.567 16.5 21.75l-.394-1.183a2.25 2.25 0 0 0-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 0 0 1.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 0 0 1.423 1.423l1.183.394-1.183.394a2.25 2.25 0 0 0-1.423 1.423Z"/></svg>
+          </div>
+          <h3>AI & Machine Learning</h3>
+          <p>Implement intelligent solutions that help nonprofits scale their impact: predictive models, NLP tools, and AI-powered automation.</p>
+          <ul class="service-list">
+            <li>Predictive analytics for program outcomes</li>
+            <li>Natural language processing</li>
+            <li>Resource allocation optimization</li>
+            <li>Automated reporting pipelines</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-number">03</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5.25 14.25h13.5m-13.5 0a3 3 0 0 1-3-3m3 3a3 3 0 1 0 6 0m-6 0H3m16.5 0a3 3 0 0 0 3-3m-3 3a3 3 0 1 1-6 0m6 0h1.5m-7.5 0V5.625A2.625 2.625 0 0 1 12 3v0a2.625 2.625 0 0 1 2.625 2.625V14.25m-5.25 0V5.625"/></svg>
+          </div>
+          <h3>IT Infrastructure</h3>
+          <p>Assess, modernize, and secure your technology stack so your team can focus on mission rather than managing tools.</p>
+          <ul class="service-list">
+            <li>Tech stack audits and recommendations</li>
+            <li>Cloud migration and setup</li>
+            <li>Database design and optimization</li>
+            <li>Security assessment</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-number">04</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m.94 3.198.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0 1 12 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 0 1 6 18.719m12 0a5.971 5.971 0 0 0-.941-3.197m0 0A5.995 5.995 0 0 0 12 12.75a5.995 5.995 0 0 0-5.058 2.772m0 0a3 3 0 0 0-4.681 2.72 8.986 8.986 0 0 0 3.74.477m.94-3.197a5.971 5.971 0 0 0-.94 3.197M15 6.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm6 3a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Zm-13.5 0a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Z"/></svg>
+          </div>
+          <h3>Hackathons & Workshops</h3>
+          <p>We organize focused hackathon sprints where volunteer teams tackle your specific data challenge in one intensive session.</p>
+          <ul class="service-list">
+            <li>Scoped 1-2 day hackathons</li>
+            <li>Data literacy workshops</li>
+            <li>Tool training for nonprofit staff</li>
+            <li>Ongoing mentorship support</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-number">05</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7.5 14.25v2.25m3-4.5v4.5m3-6.75v6.75m3-9v9M6 20.25h12A2.25 2.25 0 0 0 20.25 18V6A2.25 2.25 0 0 0 18 3.75H6A2.25 2.25 0 0 0 3.75 6v12A2.25 2.25 0 0 0 6 20.25Z"/></svg>
+          </div>
+          <h3>Research & Reporting</h3>
+          <p>Data-driven research to support your advocacy, grant applications, and communications strategy with evidence-backed insights.</p>
+          <ul class="service-list">
+            <li>Community needs assessments</li>
+            <li>Policy impact research</li>
+            <li>Grant data support</li>
+            <li>Annual report analysis</li>
+          </ul>
+        </div>
+        <div class="service-card service-card--cta">
+          <div class="service-cta-inner">
+            <p class="service-cta-eyebrow">Ready to get started?</p>
+            <h3>Book a free discovery call with our team</h3>
+            <p>Tell us about your data challenge. We'll match you with the right volunteers and scope a project together.</p>
+            <a href="#meeting" class="btn btn-primary">Schedule a Meeting</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Impact in action</p>
+        <h2 class="section-title">Past &amp; Current Projects</h2>
+        <p class="section-subtitle">Real work. Real nonprofits. Real impact. Here's what our community has built together.</p>
+      </div>
+      <div class="projects-grid">
+
+        <article class="project-card project-card--featured">
+          <div class="project-meta">
+            <span class="project-tag project-tag--food">Food Sustainability</span>
+            <span class="project-status project-status--completed">Completed</span>
+          </div>
+          <h3 class="project-title">NYC Food Islands Mapping</h3>
+          <p class="project-desc">Mapped and visualized food insecurity across New York City, identifying connected clusters of food resources ("food islands") where multiple sources serve people in need seven days a week. Enabled smarter outreach and gap identification for partner organizations.</p>
+          <div class="project-partners">
+            <span class="partners-label">Partners:</span>
+            <span class="partner-tag">City Harvest</span>
+            <span class="partner-tag">FeedNYC</span>
+          </div>
+          <div class="project-outcome">
+            <div class="outcome-item">
+              <strong>Mapped</strong>
+              <span>Every food pantry, soup kitchen, and meal program in NYC</span>
+            </div>
+            <div class="outcome-item">
+              <strong>Identified</strong>
+              <span>Critical food deserts and high-density food island clusters</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="project-tag project-tag--democracy">Democracy</span>
+            <span class="project-status project-status--ongoing">Ongoing</span>
+          </div>
+          <h3 class="project-title">Civic Engagement Data Platform</h3>
+          <p class="project-desc">Building data infrastructure to track and improve voter registration, civic education participation, and community outreach effectiveness for grassroots democracy organizations.</p>
+          <div class="project-partners">
+            <span class="partners-label">Focus:</span>
+            <span class="partner-tag">Voter Access</span>
+            <span class="partner-tag">Community Organizing</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="project-tag project-tag--immigration">Immigration</span>
+            <span class="project-status project-status--completed">Completed</span>
+          </div>
+          <h3 class="project-title">Immigrant Resource Navigator</h3>
+          <p class="project-desc">Data pipeline and visualization tool connecting immigrant families to legal aid, housing, healthcare, and social services based on zip code and eligibility criteria.</p>
+          <div class="project-partners">
+            <span class="partners-label">Focus:</span>
+            <span class="partner-tag">Legal Aid</span>
+            <span class="partner-tag">Social Services</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="project-tag project-tag--equity">Social Equity</span>
+            <span class="project-status project-status--ongoing">Ongoing</span>
+          </div>
+          <h3 class="project-title">Housing Inequity Analysis</h3>
+          <p class="project-desc">Analyzing eviction data, rent burden, and housing access patterns across NYC neighborhoods to support advocacy organizations in targeting interventions and policy work.</p>
+          <div class="project-partners">
+            <span class="partners-label">Focus:</span>
+            <span class="partner-tag">Housing Justice</span>
+            <span class="partner-tag">Policy Advocacy</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="project-tag project-tag--equity">Social Equity</span>
+            <span class="project-status project-status--completed">Completed</span>
+          </div>
+          <h3 class="project-title">Criminal Justice Dashboard</h3>
+          <p class="project-desc">Interactive reporting tool visualizing recidivism trends, incarceration demographics, and reentry support resources, enabling evidence-based advocacy for justice reform.</p>
+          <div class="project-partners">
+            <span class="partners-label">Focus:</span>
+            <span class="partner-tag">Justice Reform</span>
+            <span class="partner-tag">Reentry Support</span>
+          </div>
+        </article>
+
+        <article class="project-card project-card--open">
+          <div class="project-open-inner">
+            <div class="project-open-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 4.5v15m7.5-7.5h-15"/></svg>
+            </div>
+            <h3>Your Nonprofit Could Be Next</h3>
+            <p>We take on new partners every quarter. If you have a data challenge and a mission we believe in, let's talk.</p>
+            <a href="#meeting" class="btn btn-outline">Start a Conversation</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">The process</p>
+        <h2 class="section-title">How We Work With You</h2>
+      </div>
+      <div class="process-steps">
+        <div class="process-step">
+          <div class="step-number">1</div>
+          <h3>Discovery Call</h3>
+          <p>We meet with your team to understand your mission, your data, and the challenge you're trying to solve.</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step">
+          <div class="step-number">2</div>
+          <h3>Scoping &amp; Matching</h3>
+          <p>We scope the project and match you with volunteers who have the exact skills your work needs.</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step">
+          <div class="step-number">3</div>
+          <h3>Build &amp; Deliver</h3>
+          <p>Our team executes — through hackathons, sprints, or ongoing engagements — and hands off work your team can maintain.</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step">
+          <div class="step-number">4</div>
+          <h3>Ongoing Support</h3>
+          <p>We don't disappear after delivery. Volunteers stay connected to help your team get the most from new tools.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-layout">
+        <div class="about-text">
+          <p class="section-eyebrow">Who we are</p>
+          <h2 class="section-title">Grassroots Tech for a More Just City</h2>
+          <p>NYC DSSG is a volunteer-led collective of data scientists, AI engineers, and IT professionals based in New York City. We believe that the tools of modern technology should serve the public good, not just the private sector.</p>
+          <p>We organize because we live here. Our volunteers are New Yorkers who understand the communities we serve. We bring technical rigor and genuine care to every project we take on.</p>
+          <p>Our model is simple: nonprofits apply with a data challenge; we staff a team of skilled volunteers; we build something real together. No consulting fees. No equity. Just impact.</p>
+          <div class="about-values">
+            <div class="value">
+              <strong>Community-first</strong>
+              <span>We serve at-risk communities, not institutional interests</span>
+            </div>
+            <div class="value">
+              <strong>Rigorous</strong>
+              <span>We bring professional-grade technical standards to every project</span>
+            </div>
+            <div class="value">
+              <strong>Transparent</strong>
+              <span>Open source where possible, documented always</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="about-card-stack">
+            <div class="about-stat-card">
+              <span class="about-stat-num">2018</span>
+              <span class="about-stat-label">Founded in NYC</span>
+            </div>
+            <div class="about-stat-card">
+              <span class="about-stat-num">50+</span>
+              <span class="about-stat-label">Active Volunteers</span>
+            </div>
+            <div class="about-stat-card">
+              <span class="about-stat-num">12+</span>
+              <span class="about-stat-label">Nonprofits Served</span>
+            </div>
+            <div class="about-meetup-card">
+              <div class="meetup-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5"/></svg>
+              </div>
+              <div>
+                <strong>Monthly Meetups</strong>
+                <span>Join our community events in NYC</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOLUNTEER -->
+  <section class="volunteer-section" id="volunteer">
+    <div class="container">
+      <div class="volunteer-layout">
+        <div class="volunteer-text">
+          <p class="section-eyebrow">Join us</p>
+          <h2 class="section-title">Volunteer Your Skills</h2>
+          <p>Whether you're a data scientist, ML engineer, software developer, UX designer, or just curious and eager to contribute — there's a place for you in our community.</p>
+          <div class="volunteer-roles">
+            <div class="role-tag">Data Science</div>
+            <div class="role-tag">Machine Learning</div>
+            <div class="role-tag">Data Engineering</div>
+            <div class="role-tag">Software Development</div>
+            <div class="role-tag">UX / Design</div>
+            <div class="role-tag">Project Management</div>
+            <div class="role-tag">Data Analysis</div>
+            <div class="role-tag">Visualization</div>
+          </div>
+        </div>
+        <div class="volunteer-form-wrap">
+          <form class="volunteer-form" id="volunteer-form" novalidate>
+            <h3>Volunteer Interest Form</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="v-name">Full Name <span class="required">*</span></label>
+                <input type="text" id="v-name" name="name" placeholder="Jane Smith" required />
+              </div>
+              <div class="form-group">
+                <label for="v-email">Email <span class="required">*</span></label>
+                <input type="email" id="v-email" name="email" placeholder="jane@example.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="v-role">Primary Skill Area <span class="required">*</span></label>
+              <select id="v-role" name="role" required>
+                <option value="">Select your primary skill</option>
+                <option>Data Science / Analytics</option>
+                <option>Machine Learning / AI</option>
+                <option>Data Engineering</option>
+                <option>Software Development</option>
+                <option>UX / Product Design</option>
+                <option>Project Management</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="v-linkedin">LinkedIn Profile</label>
+              <input type="url" id="v-linkedin" name="linkedin" placeholder="https://linkedin.com/in/yourprofile" />
+            </div>
+            <div class="form-group">
+              <label for="v-availability">Availability</label>
+              <select id="v-availability" name="availability">
+                <option value="">How much time can you commit?</option>
+                <option>1-2 hours/month (meetups only)</option>
+                <option>4-8 hours/month (light project work)</option>
+                <option>8-16 hours/month (active project contributor)</option>
+                <option>Hackathon sprints only (intensive, short-term)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="v-message">Tell us about yourself &amp; why you want to join</label>
+              <textarea id="v-message" name="message" rows="3" placeholder="Brief background and what motivates you to do this work..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Submit Volunteer Interest</button>
+            <p class="form-note">We typically respond within 5 business days. Joining our <a href="https://www.eventbrite.com/e/dssg-nyc-data-science-for-social-good-meet-up-tickets-1671837644399" target="_blank" rel="noopener">next meetup</a> is a great first step.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEETING / NONPROFIT CTA -->
+  <section class="meeting-section" id="meeting">
+    <div class="container">
+      <div class="meeting-layout">
+        <div class="meeting-text">
+          <p class="section-eyebrow">For nonprofits</p>
+          <h2 class="section-title">Ready to Work Together?</h2>
+          <p>If you lead or work for a nonprofit with a data challenge, we want to hear from you. Our process starts with a free 30-minute discovery call to understand your needs and explore what's possible.</p>
+          <div class="meeting-checklist">
+            <div class="check-item">
+              <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd"/></svg>
+              You have a data problem or untapped data asset
+            </div>
+            <div class="check-item">
+              <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd"/></svg>
+              You serve communities in immigration, food, democracy, or equity
+            </div>
+            <div class="check-item">
+              <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd"/></svg>
+              You're a small or mid-size org without in-house tech capacity
+            </div>
+            <div class="check-item">
+              <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd"/></svg>
+              You're based in or serve NYC communities
+            </div>
+          </div>
+        </div>
+        <div class="meeting-form-wrap">
+          <form class="meeting-form" id="meeting-form" novalidate>
+            <h3>Book a Discovery Call</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="m-name">Your Name <span class="required">*</span></label>
+                <input type="text" id="m-name" name="name" placeholder="Alex Johnson" required />
+              </div>
+              <div class="form-group">
+                <label for="m-org">Organization <span class="required">*</span></label>
+                <input type="text" id="m-org" name="org" placeholder="Your Nonprofit Name" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="m-email">Work Email <span class="required">*</span></label>
+              <input type="email" id="m-email" name="email" placeholder="alex@yournonprofit.org" required />
+            </div>
+            <div class="form-group">
+              <label for="m-focus">Focus Area</label>
+              <select id="m-focus" name="focus">
+                <option value="">Which area does your work touch?</option>
+                <option>Food Sustainability / Food Security</option>
+                <option>Immigration &amp; Refugee Services</option>
+                <option>Democracy &amp; Civic Engagement</option>
+                <option>Social Equity &amp; Justice</option>
+                <option>Housing</option>
+                <option>Healthcare Access</option>
+                <option>Education</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="m-challenge">Describe your data challenge <span class="required">*</span></label>
+              <textarea id="m-challenge" name="challenge" rows="4" placeholder="What data do you have? What problem are you trying to solve? What would success look like?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Request a Discovery Call</button>
+            <p class="form-note">100% free. No strings. We respond within 3 business days.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="nav-logo footer-logo">
+            <span class="logo-mark">NYC</span>
+            <span class="logo-sep">×</span>
+            <span class="logo-text">DSSG</span>
+          </a>
+          <p class="footer-tagline">Grassroots tech for social good. New York City.</p>
+          <div class="footer-social">
+            <a href="https://www.eventbrite.com/e/dssg-nyc-data-science-for-social-good-meet-up-tickets-1671837644399" target="_blank" rel="noopener" aria-label="Eventbrite">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.5 8.5h-9v2h9v-2zm0 3h-9v2h9v-2zm0 3h-5v2h5v-2z"/></svg>
+              Meetups
+            </a>
+            <a href="https://github.com/dssg" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Data Analysis &amp; Visualization</a></li>
+            <li><a href="#services">AI &amp; Machine Learning</a></li>
+            <li><a href="#services">IT Infrastructure</a></li>
+            <li><a href="#services">Hackathons &amp; Workshops</a></li>
+            <li><a href="#services">Research &amp; Reporting</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Focus Areas</h4>
+          <ul>
+            <li><a href="#services">Immigration</a></li>
+            <li><a href="#services">Democracy</a></li>
+            <li><a href="#services">Food Sustainability</a></li>
+            <li><a href="#services">Social Equity</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Get Involved</h4>
+          <ul>
+            <li><a href="#volunteer">Volunteer Your Skills</a></li>
+            <li><a href="#meeting">Partner as a Nonprofit</a></li>
+            <li><a href="https://www.eventbrite.com/e/dssg-nyc-data-science-for-social-good-meet-up-tickets-1671837644399" target="_blank" rel="noopener">Attend a Meetup</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 NYC Data Science for Social Good. All rights reserved.</p>
+        <p class="footer-mission-small">Pro bono technology for nonprofits serving New York City.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="form-toast" id="form-toast" role="alert" aria-live="polite"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
